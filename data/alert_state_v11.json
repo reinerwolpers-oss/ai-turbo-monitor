@@ -1,13 +1,13 @@
 {
   "ttwo-turbo": {
-    "zone": "warning",
+    "zone": "KO",
     "cross_candle": null,
     "rsi_zone": "normal"
   },
   "nvda-stock": {
     "zone": "normal",
     "cross_candle": null,
-    "rsi_zone": "normal"
+    "rsi_zone": "overbought"
   },
   "googl-stock": {
     "zone": "normal",
